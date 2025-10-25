@@ -1,0 +1,46 @@
+@import "tailwindcss";
+body{
+  background-color: #FFFFFF;
+}
+@font-face {
+  font-family: Inter;
+  src: url("./assets/fonts/Inter_18pt-Regular.ttf");
+}
+/* @theme{
+  --font-Inter:Inter 'san sserif'
+} */
+
+
+.img{
+  /* background-image: url(./images/B11R-cover-image.avif); */
+  background-size: cover;
+  justify-content: center;
+  width: 95%;
+  height: 85vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 50px;
+  margin-top: 20px;
+
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease forwards;
+}
+.imgbut{
+  background-image: url(./images/road-220058_1280.jpg);
+  background-size: cover;
+  background-position: center;
+  width: 700px;
+  height: 60px;
+}
